@@ -8,6 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
     "react": "19.0.0-rc-8b08e99e-20240713",
     "react-confetti": "^6.4.0",
     "react-dom": "19.0.0-rc-8b08e99e-20240713",
